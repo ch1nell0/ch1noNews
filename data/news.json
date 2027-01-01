@@ -1,11 +1,43 @@
 [
   {
+    "original_title": "Chiama il 112 e confessa di aver ucciso la moglie a Cagliari",
+    "url": "https://www.repubblica.it/cronaca/2027/01/01/news/femminicidio_cagliari_marito_uccide_moglie-425840588/",
+    "domain": "repubblica.it",
+    "region": "IT",
+    "title": "Chiama il 112 e confessa di aver ucciso la moglie a Cagliari",
+    "score": 4
+  },
+  {
+    "original_title": "Medio Oriente, le news. Usa e Israele lanciano l'attacco all'Iran, esplosioni in tutto il Paese",
+    "url": "https://www.repubblica.it/esteri/2027/01/01/diretta/iran_stati_uniti_news_oggi-425840535/",
+    "domain": "repubblica.it",
+    "region": "IT",
+    "title": "Medio Oriente, le news. Usa e Israele lanciano l'attacco all'Iran, esplosioni in tutto il Paese",
+    "score": 8
+  },
+  {
+    "original_title": "Magistrato dona 9000 euro della tredicesima in beneficenza: “Faccio parte di una élite strapagata”",
+    "url": "https://bologna.repubblica.it/cronaca/2027/01/01/news/magistrato_dona_9000_euro_tredicesima_beneficenza_18_associazioni_cucine_popolari-425840294/",
+    "domain": "repubblica.it",
+    "region": "IT",
+    "title": "Magistrato dona 9000 euro della tredicesima in beneficenza: “Faccio parte di una élite strapagata”",
+    "score": 3
+  },
+  {
+    "original_title": "Banche, allarme cybersicurezza colpite Mediolanum, Ifis e Poste",
+    "url": "https://www.repubblica.it/economia/2027/01/01/news/banche_allarme_cybersicurezza_colpite_mediolanum_e_ifis-425840219/",
+    "domain": "repubblica.it",
+    "region": "IT",
+    "title": "Banche, allarme cybersicurezza colpite Mediolanum, Ifis e Poste",
+    "score": 6
+  },
+  {
     "original_title": "L’abbraccio di Milano alle vittime di Crans. Le famiglie: “41 vite calpestate da piedi ingiusti”",
     "url": "https://milano.repubblica.it/cronaca/2027/01/01/news/concerto_milano_vittime_crans_commemorazione_famiglie_vittime_feriti-425839987/",
     "domain": "repubblica.it",
     "region": "IT",
     "title": "L’abbraccio di Milano alle vittime di Crans. Le famiglie: “41 vite calpestate da piedi ingiusti”",
-    "score": 4
+    "score": 8
   },
   {
     "original_title": "Gucci, parla il grande accusatore Carmine Rotondaro: “Voglio svelare il volto nascosto del lusso”",
@@ -13,39 +45,39 @@
     "domain": "repubblica.it",
     "region": "IT",
     "title": "Gucci, parla il grande accusatore Carmine Rotondaro: “Voglio svelare il volto nascosto del lusso”",
-    "score": 3
-  },
-  {
-    "original_title": "Cuba, il capodanno triste dell’Avana: tra veglioni nostalgici, cannonate e reggaeton",
-    "url": "https://www.repubblica.it/esteri/2027/01/01/news/cuba_capodanno_2027_avana_reportage-425839961/",
-    "domain": "repubblica.it",
-    "region": "IT",
-    "title": "Cuba, il capodanno triste dell’Avana: tra veglioni nostalgici, cannonate e reggaeton",
-    "score": 3
-  },
-  {
-    "original_title": "Rave in corso a Bologna dopo il tentato sgombero. La polizia a distanza identifica chi esce",
-    "url": "https://bologna.repubblica.it/cronaca/2027/01/01/news/rave_bologna_continua_dopo_tentato_sgombero_polemiche-425839910/",
-    "domain": "repubblica.it",
-    "region": "IT",
-    "title": "Rave in corso a Bologna dopo il tentato sgombero. La polizia a distanza identifica chi esce",
-    "score": 5
-  },
-  {
-    "original_title": "Tutto cominciò nella via Gluck: Celentano compie 89 anni e trasforma la sua biografia in un evento",
-    "url": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/adriano_celentano_claudia_mori_dalla_via_gluck_alla_luna_mostra_milano-425839860/",
-    "domain": "repubblica.it",
-    "region": "IT",
-    "title": "Tutto cominciò nella via Gluck: Celentano compie 89 anni e trasforma la sua biografia in un evento",
     "score": 7
   },
   {
-    "original_title": "La Curia di Bologna difende don Enrico, il parroco in crociera. “Tutto lecito, ma Zuppi perplesso”",
-    "url": "https://bologna.repubblica.it/cronaca/2027/01/01/news/parroco_crociera_enrico_petrucci_curia_bologna_zuppi-425839816/",
-    "domain": "repubblica.it",
+    "original_title": "Gli esplode un petardo in mano: morto un 28enne a Pompei",
+    "url": "https://www.ilfattoquotidiano.it/2027/01/01/petardo-esploso-mano-pompei-notizie/8617525/",
+    "domain": "ilfattoquotidiano.it",
     "region": "IT",
-    "title": "La Curia di Bologna difende don Enrico, il parroco in crociera. “Tutto lecito, ma Zuppi perplesso”",
+    "title": "Gli esplode un petardo in mano: morto un 28enne a Pompei",
     "score": 1
+  },
+  {
+    "original_title": "Cade dal balcone dopo i festeggiamenti per Capodanno: morto 49enne nell’Anconetano",
+    "url": "https://www.ilfattoquotidiano.it/2027/01/01/caduta-balcone-capodanno-senigallia-morto-ancona/8617521/",
+    "domain": "ilfattoquotidiano.it",
+    "region": "IT",
+    "title": "Cade dal balcone dopo i festeggiamenti per Capodanno: morto 49enne nell’Anconetano",
+    "score": 4
+  },
+  {
+    "original_title": "Iran: Trump chiama Eisenkot, “Israele in stato d’allerta per un nuovo attacco”. Londra richiama il personale dell’Ambasciata",
+    "url": "https://www.ilfattoquotidiano.it/2027/01/01/trump-iran-attacchi-militari-londra-ritiro-ambasciata/8617514/",
+    "domain": "ilfattoquotidiano.it",
+    "region": "IT",
+    "title": "Iran: Trump chiama Eisenkot, “Israele in stato d’allerta per un nuovo attacco”. Londra richiama il personale dell’Ambasciata",
+    "score": 7
+  },
+  {
+    "original_title": "“È colpa della madre e della tata, si sono alzate perché il bambino piangeva”: l’assurda versione del pilota accusato della morte di Diógenes",
+    "url": "https://www.ilfattoquotidiano.it/2027/01/01/morte-diogenes-buzios-pilota-barca-versione-colpa-moglie-tata/8617505/",
+    "domain": "ilfattoquotidiano.it",
+    "region": "IT",
+    "title": "“È colpa della madre e della tata, si sono alzate perché il bambino piangeva”: l’assurda versione del pilota accusato della morte di Diógenes",
+    "score": 3
   },
   {
     "original_title": "Ucraina, il nuovo nemico dei militari sono le minorenni: almeno 40 soldati sedotti e avvelenati. Kiev: “Mandate dai russi”",
@@ -53,7 +85,7 @@
     "domain": "ilfattoquotidiano.it",
     "region": "IT",
     "title": "Ucraina, il nuovo nemico dei militari sono le minorenni: almeno 40 soldati sedotti e avvelenati. Kiev: “Mandate dai russi”",
-    "score": 3
+    "score": 2
   },
   {
     "original_title": "Casa dolce casa, le agevolazioni fiscali del 2027 per ristrutturazioni, mobili, efficientamento energetico e affitti",
@@ -61,39 +93,7 @@
     "domain": "ilfattoquotidiano.it",
     "region": "IT",
     "title": "Casa dolce casa, le agevolazioni fiscali del 2027 per ristrutturazioni, mobili, efficientamento energetico e affitti",
-    "score": 6
-  },
-  {
-    "original_title": "Sales morto, il calcio è di nuovo sotto choc: un altro scontro fatale dopo il caso De Miguel",
-    "url": "https://www.ilfattoquotidiano.it/2027/01/01/arthur-sales-morto-calcio-reazioni-scontro-jesus-de-miguel/8617472/",
-    "domain": "ilfattoquotidiano.it",
-    "region": "IT",
-    "title": "Sales morto, il calcio è di nuovo sotto choc: un altro scontro fatale dopo il caso De Miguel",
-    "score": 1
-  },
-  {
-    "original_title": "Israele torna a sedersi nel board dell’Unicef dopo 14 anni. Msf: “Inaccettabile, mina la credibilità delle Nazioni Unite”",
-    "url": "https://www.ilfattoquotidiano.it/2027/01/01/israele-unicef-consiglio-esecutivo-notizie/8617432/",
-    "domain": "ilfattoquotidiano.it",
-    "region": "IT",
-    "title": "Israele torna a sedersi nel board dell’Unicef dopo 14 anni. Msf: “Inaccettabile, mina la credibilità delle Nazioni Unite”",
     "score": 8
-  },
-  {
-    "original_title": "Morto Arthur Sales, calciatore del Mamelodi: aveva 24 anni. Lo scontro in allenamento 4 giorni dopo la finale contro il Psg",
-    "url": "https://www.ilfattoquotidiano.it/2027/01/01/arthur-sales-morto-mamelodi-sundowns-notizie-oggi/8617459/",
-    "domain": "ilfattoquotidiano.it",
-    "region": "IT",
-    "title": "Morto Arthur Sales, calciatore del Mamelodi: aveva 24 anni. Lo scontro in allenamento 4 giorni dopo la finale contro il Psg",
-    "score": 5
-  },
-  {
-    "original_title": "“A tutti coloro la cui vita ha preso una svolta nel 2026: mantenete la calma. Ho sentito tutto quest’anno e sono ancora qui”: il messaggio di Monfils",
-    "url": "https://www.ilfattoquotidiano.it/2027/01/01/a-tutti-coloro-la-cui-vita-ha-preso-una-svolta-nel-2026-mantenete-la-calma-ho-sentito-tutto-questanno-e-sono-ancora-qui-il-messaggio-di-monfils/8617445/",
-    "domain": "ilfattoquotidiano.it",
-    "region": "IT",
-    "title": "“A tutti coloro la cui vita ha preso una svolta nel 2026: mantenete la calma. Ho sentito tutto quest’anno e sono ancora qui”: il messaggio di Monfils",
-    "score": 3
   },
   {
     "original_title": "Ivan Graziani, 30 anni senza il talento incompreso del rock",
@@ -101,7 +101,7 @@
     "domain": "ansa.it",
     "region": "IT",
     "title": "Ivan Graziani, 30 anni senza il talento incompreso del rock",
-    "score": 2
+    "score": 9
   },
   {
     "original_title": "Stop all'home banking su diverse banche fino al 4 gennaio contro gli attacchi hacker",
@@ -109,7 +109,7 @@
     "domain": "ansa.it",
     "region": "IT",
     "title": "Stop all'home banking su diverse banche fino al 4 gennaio contro gli attacchi hacker",
-    "score": 8
+    "score": 9
   },
   {
     "original_title": "WhatsApp si aggiorna per festeggiare il 2027 con animazioni dedicate al nuovo anno",
@@ -125,7 +125,7 @@
     "domain": "ansa.it",
     "region": "IT",
     "title": "ANSA Newsroom | Tutte le puntate del nuovo approfondimento dell'Agenzia",
-    "score": 4
+    "score": 5
   },
   {
     "original_title": "Trasportato ai confini del mondo quantistico il più grande oggetto di sempre",
@@ -133,7 +133,7 @@
     "domain": "ansa.it",
     "region": "IT",
     "title": "Trasportato ai confini del mondo quantistico il più grande oggetto di sempre",
-    "score": 2
+    "score": 1
   },
   {
     "original_title": "Le mostre di Capodanno, da Miró all'Arte Povera",
@@ -141,7 +141,7 @@
     "domain": "ansa.it",
     "region": "IT",
     "title": "Le mostre di Capodanno, da Miró all'Arte Povera",
-    "score": 7
+    "score": 3
   },
   {
     "original_title": "Sigarette, pedaggi, trafori e Internet: tutti gli aumenti del 2027 da gennaio in poi, ecco cosa costerà di più",
@@ -149,7 +149,7 @@
     "domain": "ilmessaggero.it",
     "region": "IT",
     "title": "Sigarette, pedaggi, trafori e Internet: tutti gli aumenti del 2027 da gennaio in poi, ecco cosa costerà di più",
-    "score": 7
+    "score": 2
   },
   {
     "original_title": "Tempesta Eric in arrivo, scatta l'allerta meteo domani per temporali intensi e rischio frane in cinque regioni",
@@ -157,7 +157,7 @@
     "domain": "ilmessaggero.it",
     "region": "IT",
     "title": "Tempesta Eric in arrivo, scatta l'allerta meteo domani per temporali intensi e rischio frane in cinque regioni",
-    "score": 8
+    "score": 1
   },
   {
     "original_title": "ISEE 2027, cambia la DSU: nuovi modelli per bonus, sussidi e agevolazioni. Cosa bisogna dichiarare",
@@ -165,7 +165,7 @@
     "domain": "ilmessaggero.it",
     "region": "IT",
     "title": "ISEE 2027, cambia la DSU: nuovi modelli per bonus, sussidi e agevolazioni. Cosa bisogna dichiarare",
-    "score": 5
+    "score": 3
   },
   {
     "original_title": "Bollo auto, scatta l'esenzione: date e regole Regione per Regione. Ecco dove bisogna revocare il pagamento e dove ci pensa l'ente",
@@ -173,23 +173,55 @@
     "domain": "ilmessaggero.it",
     "region": "IT",
     "title": "Bollo auto, scatta l'esenzione: date e regole Regione per Regione. Ecco dove bisogna revocare il pagamento e dove ci pensa l'ente",
-    "score": 4
+    "score": 2
   },
   {
-    "original_title": "Crans-Montana, campane e lacrime a un anno dalla strage. L'ambasciatore: «Spero in sentenza entro il 2028»",
-    "url": "https://www.ilmessaggero.it/mondo/crans_montana_cosa_e_successo_oggi_ultime_notizie-9980640.html",
+    "original_title": "Crans, le lacrime e la rabbia: «Vite calpestate da stolti». Le commemorazioni a un anno dalla tragedia",
+    "url": "https://www.ilmessaggero.it/mondo/crans_rmontana_anniversario_vittime_famiglie_ultime_notizie_oggi-9981348.html",
     "domain": "ilmessaggero.it",
     "region": "IT",
-    "title": "Crans-Montana, campane e lacrime a un anno dalla strage. L'ambasciatore: «Spero in sentenza entro il 2028»",
+    "title": "Crans, le lacrime e la rabbia: «Vite calpestate da stolti». Le commemorazioni a un anno dalla tragedia",
     "score": 7
   },
   {
-    "original_title": "«Mi sento in colpa per essere viva, anche una candela fa paura». La testimonianza di Charlotte, sopravvissuta a Crans Montana",
-    "url": "https://www.ilmessaggero.it/mondo/crans_montana_sopravvissuta_charlotte_paura_candela_cosa_ha_detto-9980898.html",
+    "original_title": "Crans, la lettera delle sei famiglie italiane: «Per il mondo è passato un anno, per noi è ancora quella notte»",
+    "url": "https://www.ilmessaggero.it/italia/crans_montana_lettera_famiglie_vittime_italiane_giustizia_verita_risarcimenti-9981358.html",
     "domain": "ilmessaggero.it",
     "region": "IT",
-    "title": "«Mi sento in colpa per essere viva, anche una candela fa paura». La testimonianza di Charlotte, sopravvissuta a Crans Montana",
+    "title": "Crans, la lettera delle sei famiglie italiane: «Per il mondo è passato un anno, per noi è ancora quella notte»",
+    "score": 5
+  },
+  {
+    "original_title": "Che fine ha fatto Robinio Vaz? L’attaccante della Roma non si presenta agli allenamenti dell’Hull City: «Non sappiamo dove sia»",
+    "url": "https://www.open.online/2027/01/01/robinio-vaz-roma-allenamenti-hull-city/",
+    "domain": "open.online",
+    "region": "IT",
+    "title": "Che fine ha fatto Robinio Vaz? L’attaccante della Roma non si presenta agli allenamenti dell’Hull City: «Non sappiamo dove sia»",
     "score": 1
+  },
+  {
+    "original_title": "Trump valuta un nuovo attacco contro l’Iran: Israele in stato di «massima allerta», Londra ritira il personale dell’ambasciata",
+    "url": "https://www.open.online/2027/01/01/trump-ipotesi-attacco-iran-israele/",
+    "domain": "open.online",
+    "region": "IT",
+    "title": "Trump valuta un nuovo attacco contro l’Iran: Israele in stato di «massima allerta», Londra ritira il personale dell’ambasciata",
+    "score": 7
+  },
+  {
+    "original_title": "I democratici preparano l’assalto a Trump: pronte decine di indagini su corruzione e affari in famiglia. Cosa rischia il presidente Usa",
+    "url": "https://www.open.online/2027/01/01/congresso-usa-democratici-indagini-trump/",
+    "domain": "open.online",
+    "region": "IT",
+    "title": "I democratici preparano l’assalto a Trump: pronte decine di indagini su corruzione e affari in famiglia. Cosa rischia il presidente Usa",
+    "score": 6
+  },
+  {
+    "original_title": "Lo yacht di Valentino cambia padrone: chi è il finanziere che l’ha comprato per quasi 12 milioni",
+    "url": "https://www.open.online/2027/01/01/yacht-valentino-nuovo-proprietario/",
+    "domain": "open.online",
+    "region": "IT",
+    "title": "Lo yacht di Valentino cambia padrone: chi è il finanziere che l’ha comprato per quasi 12 milioni",
+    "score": 4
   },
   {
     "original_title": "Scontri al rave di Bologna, il sindaco Lepore va all’attacco del governo: «Il Viminale si dia una svegliata e protegga le città»",
@@ -205,39 +237,7 @@
     "domain": "open.online",
     "region": "IT",
     "title": "Milano, ragazza irlandese circondata e molestata da tre uomini: l’aggressione dopo il concerto di Capodanno in piazza Duomo",
-    "score": 4
-  },
-  {
-    "original_title": "Strage di fine anno nel Mediterraneo, un gommone urta una piattaforma petrolifera dismessa e affonda: «Almeno 25 morti»",
-    "url": "https://www.open.online/2027/01/01/strage-migranti-piattaforma-didon-tunisia-sea-watch/",
-    "domain": "open.online",
-    "region": "IT",
-    "title": "Strage di fine anno nel Mediterraneo, un gommone urta una piattaforma petrolifera dismessa e affonda: «Almeno 25 morti»",
-    "score": 9
-  },
-  {
-    "original_title": "L’ultimo saluto di Paolo Celata che lascia il Tg La7 e Propaganda Live: «Questo per me è l’ultimo telegiornale» – Il video",
-    "url": "https://www.open.online/2027/01/01/paolo-celata-ultimo-saluto-tg-la7-video/",
-    "domain": "open.online",
-    "region": "IT",
-    "title": "L’ultimo saluto di Paolo Celata che lascia il Tg La7 e Propaganda Live: «Questo per me è l’ultimo telegiornale» – Il video",
-    "score": 9
-  },
-  {
-    "original_title": "Se un defunto ha debiti con il Fisco, non basta essere parenti per doverli pagare: la sentenza della Cassazione",
-    "url": "https://www.open.online/2027/01/01/successione-debiti-fisco-defunto-senza-rinuncia-eredita-sentenza-cassazione/",
-    "domain": "open.online",
-    "region": "IT",
-    "title": "Se un defunto ha debiti con il Fisco, non basta essere parenti per doverli pagare: la sentenza della Cassazione",
-    "score": 1
-  },
-  {
-    "original_title": "L’ad di Ryanair parte per le vacanze, ma prima si mette al gate a controllare i bagagli: quattro passeggeri bloccati – Il video",
-    "url": "https://www.open.online/2027/01/01/ryanair-michael-oleary-controllo-bagagli-gate-dublino-vacanze/",
-    "domain": "open.online",
-    "region": "IT",
-    "title": "L’ad di Ryanair parte per le vacanze, ma prima si mette al gate a controllare i bagagli: quattro passeggeri bloccati – Il video",
-    "score": 9
+    "score": 6
   },
   {
     "original_title": "Neonato nasce in casa, cianotico e in ipotermia: il personale del 118 lo salva in extremis",
@@ -245,31 +245,23 @@
     "domain": "ilgazzettino.it",
     "region": "IT",
     "title": "Neonato nasce in casa, cianotico e in ipotermia: il personale del 118 lo salva in extremis",
-    "score": 2
+    "score": 7
   },
   {
-    "original_title": "Giacomo è il primo bambino nato del 2027 in provincia di Padova: l'ostetrica con cui è venuto alla luce è la stessa che fece nascere la mamma",
-    "url": "https://www.ilgazzettino.it/nordest/padova/giacomo_primo_bambino_nato_2027_cittadella-9980776.html",
+    "original_title": "Meteo Alto Adige, neve record in valle Aurina: mai così tanta almeno dal 1981",
+    "url": "https://www.ilgazzettino.it/nordest/primopiano/neve_record_alto_adige_valle_aurina_klausberg_1981-9981109.html",
     "domain": "ilgazzettino.it",
     "region": "IT",
-    "title": "Giacomo è il primo bambino nato del 2027 in provincia di Padova: l'ostetrica con cui è venuto alla luce è la stessa che fece nascere la mamma",
-    "score": 6
+    "title": "Meteo Alto Adige, neve record in valle Aurina: mai così tanta almeno dal 1981",
+    "score": 4
   },
   {
-    "original_title": "Parcheggi a Cortina d'Ampezzo, auto bloccate sul ghiaccio in via dello Stadio. «Vengono i pompieri a trainare le auto»",
-    "url": "https://www.ilgazzettino.it/nordest/belluno/cortina_caos_traffico_parcheggi_ghiaccio_turisti_cabinovia_apollonio_socrepes-9980308.html",
+    "original_title": "Si allontana nel bosco dopo una lite con gli amici: giovane ritrovato all?alba. Lievemente ferito uno dei compagni che aveva tentato di cercarlo",
+    "url": "https://www.ilgazzettino.it/nordest/udine/scomparso_lite_amici_trovato-9980882.html",
     "domain": "ilgazzettino.it",
     "region": "IT",
-    "title": "Parcheggi a Cortina d'Ampezzo, auto bloccate sul ghiaccio in via dello Stadio. «Vengono i pompieri a trainare le auto»",
-    "score": 5
-  },
-  {
-    "original_title": "Abano Terme, 40 accessi al pronto soccorso a Capodanno: uomo ferito all'occhio da un petardo e minorenni ubriache",
-    "url": "https://www.ilgazzettino.it/nordest/padova/abano_terme_pronto_soccorso_capodanno_2027-9981065.html",
-    "domain": "ilgazzettino.it",
-    "region": "IT",
-    "title": "Abano Terme, 40 accessi al pronto soccorso a Capodanno: uomo ferito all'occhio da un petardo e minorenni ubriache",
-    "score": 2
+    "title": "Si allontana nel bosco dopo una lite con gli amici: giovane ritrovato all?alba. Lievemente ferito uno dei compagni che aveva tentato di cercarlo",
+    "score": 9
   },
   {
     "original_title": "Meteo. Allerta valanghe Veneto 1 e 2 gennaio 2027: le zone interessate",
@@ -277,47 +269,71 @@
     "domain": "ilgazzettino.it",
     "region": "IT",
     "title": "Meteo. Allerta valanghe Veneto 1 e 2 gennaio 2027: le zone interessate",
-    "score": 1
+    "score": 5
   },
   {
-    "original_title": "Terremoto sul Garda, magnitudo 2.4: epicentro a 3 km da Limone",
-    "url": "https://www.ilgazzettino.it/nordest/primopiano/terremoto_garda_limone_magnitudo_2_4_31_dicembre_2026-9980665.html",
+    "original_title": "Parcheggi a Cortina d'Ampezzo, auto bloccate sul ghiaccio in via dello Stadio. «Vengono i pompieri a trainare le auto»",
+    "url": "https://www.ilgazzettino.it/nordest/belluno/cortina_caos_traffico_parcheggi_ghiaccio_turisti_cabinovia_apollonio_socrepes-9980308.html",
     "domain": "ilgazzettino.it",
     "region": "IT",
-    "title": "Terremoto sul Garda, magnitudo 2.4: epicentro a 3 km da Limone",
-    "score": 6
-  },
-  {
-    "original_title": "Sigarette, pedaggi, trafori e Internet: tutti gli aumenti del 2027 da gennaio in poi, ecco cosa costerà di più",
-    "url": "https://www.ilmattino.it/economia/news/sigarette_aumento_2027_pedaggi_aumenti_ultime_notizie-9981090.html",
-    "domain": "ilmattino.it",
-    "region": "IT",
-    "title": "Sigarette, pedaggi, trafori e Internet: tutti gli aumenti del 2027 da gennaio in poi, ecco cosa costerà di più",
-    "score": 8
-  },
-  {
-    "original_title": "Battipaglia, incidente mortale in autostrada: morto un 33enne. Un'altra persona in fin di vita",
-    "url": "https://www.ilmattino.it/schede/battipaglia_incidente_mortale_autostrada_deceduto_33enne-9980981.html",
-    "domain": "ilmattino.it",
-    "region": "IT",
-    "title": "Battipaglia, incidente mortale in autostrada: morto un 33enne. Un'altra persona in fin di vita",
-    "score": 7
-  },
-  {
-    "original_title": "Il momento in cui un'auto travolge un gruppo di ragazzi davanti al bar a San Gennaro Vesuviano: cinque feriti, di cui uno grave",
-    "url": "https://www.ilmattino.it/schede/auto_travolge_ragazzi_bar_san_gennaro_vesuviano_video_premium-9980873.html",
-    "domain": "ilmattino.it",
-    "region": "IT",
-    "title": "Il momento in cui un'auto travolge un gruppo di ragazzi davanti al bar a San Gennaro Vesuviano: cinque feriti, di cui uno grave",
+    "title": "Parcheggi a Cortina d'Ampezzo, auto bloccate sul ghiaccio in via dello Stadio. «Vengono i pompieri a trainare le auto»",
     "score": 3
   },
   {
-    "original_title": "Capodanno a Napoli e in Campania, il bilancio dei feriti: bimba colpita da proiettile vagante, 18enne ustionata e 102 interventi dei vigili del fuoco",
-    "url": "https://www.ilmattino.it/schede/capodanno_2027_napoli_campania_bilancio_feriti_bimba_colpita_18enne_ustionato_ultime_notizie-9980736.html",
+    "original_title": "A fuoco capanno degli attrezzi nel Veneziano, cinque mezzi dei Vigili del fuoco: il tetto era in amianto",
+    "url": "https://www.ilgazzettino.it/nordest/venezia/spinea_incendio_capanno_attrezzi_cosa_e_successo-9981170.html",
+    "domain": "ilgazzettino.it",
+    "region": "IT",
+    "title": "A fuoco capanno degli attrezzi nel Veneziano, cinque mezzi dei Vigili del fuoco: il tetto era in amianto",
+    "score": 8
+  },
+  {
+    "original_title": "Capodichino da record, ancora boom passeggeri: a dicembre quasi un milione tra arrivi e partenze",
+    "url": "https://www.ilmattino.it/cambio_di_paradigma/capodichino_da_record_ancora_boom_passeggeri_a_dicembre_quasi_un_milione_tra_arrivi_e_partenze-9981335.html",
     "domain": "ilmattino.it",
     "region": "IT",
-    "title": "Capodanno a Napoli e in Campania, il bilancio dei feriti: bimba colpita da proiettile vagante, 18enne ustionata e 102 interventi dei vigili del fuoco",
+    "title": "Capodichino da record, ancora boom passeggeri: a dicembre quasi un milione tra arrivi e partenze",
+    "score": 1
+  },
+  {
+    "original_title": "Una guida sicura, un futuro possibile: l'editoriale del direttore Vincenzo Di Vincenzo",
+    "url": "https://www.ilmattino.it/napoli/citta/una_guida_sicura_un_futuro_possibile_l_editoriale_del_direttore_vincenzo_di_vincenzo-9981337.html",
+    "domain": "ilmattino.it",
+    "region": "IT",
+    "title": "Una guida sicura, un futuro possibile: l'editoriale del direttore Vincenzo Di Vincenzo",
     "score": 6
+  },
+  {
+    "original_title": "Cuba, intervista a Aleida Guevara March: «Il sogno di mio padre è vivo: serve il dialogo ma Trump ci rispetti»",
+    "url": "https://www.ilmattino.it/primopiano/esteri/cuba_intervista_a_aleida_guevara_march_il_sogno_di_mio_padre_e_vivo_serve_il_dialogo_ma_trump_ci_rispetti-9981328.html",
+    "domain": "ilmattino.it",
+    "region": "IT",
+    "title": "Cuba, intervista a Aleida Guevara March: «Il sogno di mio padre è vivo: serve il dialogo ma Trump ci rispetti»",
+    "score": 5
+  },
+  {
+    "original_title": "Botti di Capodanno, un morto a Pompei: a Napoli una bambina colpita da un proiettile vagante",
+    "url": "https://www.ilmattino.it/schede/botti_di_capodanno_un_morto_a_pompei_a_napoli_una_bambina_colpita_da_un_proiettile_vagante-9981326.html",
+    "domain": "ilmattino.it",
+    "region": "IT",
+    "title": "Botti di Capodanno, un morto a Pompei: a Napoli una bambina colpita da un proiettile vagante",
+    "score": 2
+  },
+  {
+    "original_title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+    "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.com",
+    "region": "GLOBAL",
+    "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+    "score": 8
+  },
+  {
+    "original_title": "Storm Eric brings snow and ice for parts of the UK",
+    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.com",
+    "region": "GLOBAL",
+    "title": "Storm Eric brings snow and ice for parts of the UK",
+    "score": 2
   },
   {
     "original_title": "Energy bills rise for millions as price cap jumps by 26%",
@@ -325,15 +341,23 @@
     "domain": "bbc.com",
     "region": "GLOBAL",
     "title": "Energy bills rise for millions as price cap jumps by 26%",
-    "score": 1
+    "score": 4
   },
   {
-    "original_title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+    "original_title": "Inside the Havana shipyard targeted by US strikes",
     "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
     "domain": "bbc.com",
     "region": "GLOBAL",
-    "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
-    "score": 1
+    "title": "Inside the Havana shipyard targeted by US strikes",
+    "score": 3
+  },
+  {
+    "original_title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+    "domain": "bbc.com",
+    "region": "GLOBAL",
+    "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+    "score": 8
   },
   {
     "original_title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
@@ -341,215 +365,199 @@
     "domain": "bbc.com",
     "region": "GLOBAL",
     "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-    "score": 7
-  },
-  {
-    "original_title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
-    "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.com",
-    "region": "GLOBAL",
-    "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
-    "score": 3
-  },
-  {
-    "original_title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-    "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.com",
-    "region": "GLOBAL",
-    "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-    "score": 1
-  },
-  {
-    "original_title": "In pictures: World rings in new year with spectacular celebrations",
-    "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
-    "domain": "bbc.com",
-    "region": "GLOBAL",
-    "title": "In pictures: World rings in new year with spectacular celebrations",
-    "score": 6
-  },
-  {
-    "original_title": "Much loved California restaurant mogul dies suddenly, leaving behind wife and two young sons",
-    "url": "https://nypost.com/2027/01/01/lifestyle/adored-san-diego-restaurateur-and-father-of-two-dies-before-christmas/",
-    "domain": "nypost.com",
-    "region": "GLOBAL",
-    "title": "Much loved California restaurant mogul dies suddenly, leaving behind wife and two young sons",
-    "score": 1
-  },
-  {
-    "original_title": "Cowboys give bleak CeeDee Lamb injury update ahead of important Giants clash",
-    "url": "https://nypost.com/2027/01/01/sports/cowboys-give-bleak-ceedee-lamb-injury-update-ahead-of-important-giants-clash/",
-    "domain": "nypost.com",
-    "region": "GLOBAL",
-    "title": "Cowboys give bleak CeeDee Lamb injury update ahead of important Giants clash",
-    "score": 6
-  },
-  {
-    "original_title": "Meet the first NYC babies of 2027 — born just seconds apart in the same hospital",
-    "url": "https://nypost.com/2027/01/01/us-news/meet-the-first-nyc-babies-of-2027-born-just-seconds-apart/",
-    "domain": "nypost.com",
-    "region": "GLOBAL",
-    "title": "Meet the first NYC babies of 2027 — born just seconds apart in the same hospital",
-    "score": 3
-  },
-  {
-    "original_title": "Andy Cohen & Anderson Cooper’s top New Year’s Eve 2027 moments: engagement update, trash talking, more",
-    "url": "https://pagesix.com/video/andy-cohen-anderson-coopers-top-new-years-eve-2027-moments/",
-    "domain": "nypost.com",
-    "region": "GLOBAL",
-    "title": "Andy Cohen & Anderson Cooper’s top New Year’s Eve 2027 moments: engagement update, trash talking, more",
-    "score": 3
-  },
-  {
-    "original_title": "USC gets extended commitment from star edge rusher in major coup",
-    "url": "https://nypost.com/2027/01/01/sports/usc-trojans-luke-wafle-agrees-to-new-two-year-deal-after-transfer-drama/",
-    "domain": "nypost.com",
-    "region": "GLOBAL",
-    "title": "USC gets extended commitment from star edge rusher in major coup",
-    "score": 2
-  },
-  {
-    "original_title": "Fury as France spends ‘UK taxpayer money for stopping small boats’ on their own riots",
-    "url": "https://www.express.co.uk/news/uk/2278434/france-migrants-uk-taxpayer-small-boats",
-    "domain": "express.co.uk",
-    "region": "GLOBAL",
-    "title": "Fury as France spends ‘UK taxpayer money for stopping small boats’ on their own riots",
-    "score": 4
-  },
-  {
-    "original_title": "Aldi introduces new £1.20 rule at all supermarkets in 2027",
-    "url": "https://www.express.co.uk/news/uk/2278432/aldi-introduces-new-120-rule",
-    "domain": "express.co.uk",
-    "region": "GLOBAL",
-    "title": "Aldi introduces new £1.20 rule at all supermarkets in 2027",
-    "score": 1
-  },
-  {
-    "original_title": "Morrisons introduces new £4.80 rule at all UK supermarkets – starts in 2027",
-    "url": "https://www.express.co.uk/news/uk/2278430/morrisons-introduces-new-480-rule",
-    "domain": "express.co.uk",
-    "region": "GLOBAL",
-    "title": "Morrisons introduces new £4.80 rule at all UK supermarkets – starts in 2027",
-    "score": 2
-  },
-  {
-    "original_title": "The UK's best seaside town for 2027 named – one of the warmest places in winter",
-    "url": "https://www.express.co.uk/news/uk/2278428/uk-seaside-town-warmest-winter",
-    "domain": "express.co.uk",
-    "region": "GLOBAL",
-    "title": "The UK's best seaside town for 2027 named – one of the warmest places in winter",
-    "score": 4
-  },
-  {
-    "original_title": "Huge star turned down OBE in New Year's Honours list with brutal snub",
-    "url": "https://www.express.co.uk/news/royal/2278424/obe-new-years-honours-king-celebrity",
-    "domain": "express.co.uk",
-    "region": "GLOBAL",
-    "title": "Huge star turned down OBE in New Year's Honours list with brutal snub",
-    "score": 9
-  },
-  {
-    "original_title": "UK snow forecast as weather maps show England blanketed on Sunday with 54 counties hit",
-    "url": "https://www.express.co.uk/news/uk/2278423/uk-snow-forecast-weather-maps-blanket",
-    "domain": "express.co.uk",
-    "region": "GLOBAL",
-    "title": "UK snow forecast as weather maps show England blanketed on Sunday with 54 counties hit",
-    "score": 6
-  },
-  {
-    "original_title": "Baby in her arms, avalanche at her door: Woman's miraculous escape amid Gurez disaster",
-    "url": "https://timesofindia.indiatimes.com/city/srinagar/a-kashmir-avalanche-survivor-held-her-6-month-old-baby-as-a-wall-of-snow-stopped-6-feet-from-her-door-while-a-nearby-hamlet-in-gurez-valley-was-buried-leaving-dozens-dead-and-families-missing/articleshow/137227077.cms",
-    "domain": "timesofindia.com",
-    "region": "GLOBAL",
-    "title": "Baby in her arms, avalanche at her door: Woman's miraculous escape amid Gurez disaster",
     "score": 5
   },
   {
-    "original_title": "'He is considering another dust off': Trump discusses Iran with Eisenkot",
-    "url": "https://timesofindia.indiatimes.com/world/us/he-is-considering-another-dust-off-donald-trump-discusses-iran-with-israel-pm-eisenkot-amid-fresh-strike-speculation/articleshow/137231448.cms",
-    "domain": "timesofindia.com",
+    "original_title": "Jalen Hurts spending more time around Eagles after blood thinners drama",
+    "url": "https://nypost.com/2027/01/01/sports/jalen-hurts-spending-more-time-around-eagles-after-blood-thinners-drama/",
+    "domain": "nypost.com",
     "region": "GLOBAL",
-    "title": "'He is considering another dust off': Trump discusses Iran with Eisenkot",
-    "score": 7
+    "title": "Jalen Hurts spending more time around Eagles after blood thinners drama",
+    "score": 9
   },
   {
-    "original_title": "2027 vs 2029: Why Congress-SP are in a ‘seat-uationship’",
-    "url": "https://timesofindia.indiatimes.com/india/sp-congress-play-numbers-game-in-up-why-akhilesh-yadav-is-walking-a-tightrope-to-keep-alliance-intact/articleshow/137221326.cms",
-    "domain": "timesofindia.com",
+    "original_title": "Lakers legend fuels ‘scary’ rumors amid $350M contract uncertainty",
+    "url": "https://nypost.com/2027/01/01/sports/shaq-fuels-nikola-jokic-rumors-about-joining-luka-doncic-on-lakers/",
+    "domain": "nypost.com",
     "region": "GLOBAL",
-    "title": "2027 vs 2029: Why Congress-SP are in a ‘seat-uationship’",
-    "score": 7
+    "title": "Lakers legend fuels ‘scary’ rumors amid $350M contract uncertainty",
+    "score": 5
   },
   {
-    "original_title": "Bangladesh PM calls for ties reset with India in new year message, PM Modi responds",
-    "url": "https://timesofindia.indiatimes.com/india/pm-modi-responds-to-tarique-rahmans-new-year-greetings-calls-for-stronger-india-bangladesh-ties-amid-hasina-return-row/articleshow/137224864.cms",
-    "domain": "timesofindia.com",
+    "original_title": "Iran issues vehement threat to US as Trump renews strikes: ‘Unprecedented global economic crisis’",
+    "url": "https://nypost.com/2027/01/01/us-news/iran-issues-vehement-threat-to-us-as-trump-renews-strikes/",
+    "domain": "nypost.com",
     "region": "GLOBAL",
-    "title": "Bangladesh PM calls for ties reset with India in new year message, PM Modi responds",
+    "title": "Iran issues vehement threat to US as Trump renews strikes: ‘Unprecedented global economic crisis’",
     "score": 4
   },
   {
-    "original_title": "'Telling it affects his life': Shami keeps Sooryavanshi's batting flaws secret",
-    "url": "https://timesofindia.indiatimes.com/sports/cricket/news/telling-it-affects-his-life-mohammed-shami-keeps-sooryavanshis-batting-flaws-secret-says-career-should-not-suffer/articleshow/137229107.cms",
+    "original_title": "Mamdani made a vow to Jewish New Yorkers — now we know it was empty",
+    "url": "https://nypost.com/2027/01/01/opinion/mamdani-made-a-vow-to-jewish-new-yorkers-now-we-know-its-empty/",
+    "domain": "nypost.com",
+    "region": "GLOBAL",
+    "title": "Mamdani made a vow to Jewish New Yorkers — now we know it was empty",
+    "score": 9
+  },
+  {
+    "original_title": "Kendra Scott makes major life change after sudden end to Zac Brown marriage",
+    "url": "https://pagesix.com/2027/01/01/celebrity-news/kendra-scott-makes-major-change-after-end-to-zac-brown-marriage/",
+    "domain": "nypost.com",
+    "region": "GLOBAL",
+    "title": "Kendra Scott makes major life change after sudden end to Zac Brown marriage",
+    "score": 3
+  },
+  {
+    "original_title": "Iran war LIVE: Huge explosions rock country as ‘Supreme leader targeted’",
+    "url": "https://www.express.co.uk/news/world/2278495/huge-explosions-rock-iran-supreme",
+    "domain": "express.co.uk",
+    "region": "GLOBAL",
+    "title": "Iran war LIVE: Huge explosions rock country as ‘Supreme leader targeted’",
+    "score": 3
+  },
+  {
+    "original_title": "Fort Lauderdale ‘plane crash’: Jet Blue aircraft seen smashed as all flights stopped",
+    "url": "https://www.express.co.uk/news/world/2278494/fort-lauderdale-plane-crash-jet",
+    "domain": "express.co.uk",
+    "region": "GLOBAL",
+    "title": "Fort Lauderdale ‘plane crash’: Jet Blue aircraft seen smashed as all flights stopped",
+    "score": 7
+  },
+  {
+    "original_title": "Met Office names 53 UK towns and cities in yellow ice warning – full list",
+    "url": "https://www.express.co.uk/news/weather/2278492/met-office-names-towns-cities-ice-warning",
+    "domain": "express.co.uk",
+    "region": "GLOBAL",
+    "title": "Met Office names 53 UK towns and cities in yellow ice warning – full list",
+    "score": 7
+  },
+  {
+    "original_title": "Log burner and wood burner rule during UK ‘Black Sky Event’",
+    "url": "https://www.express.co.uk/news/uk/2278486/log-burner-wood-burner-rule-black-sky-event",
+    "domain": "express.co.uk",
+    "region": "GLOBAL",
+    "title": "Log burner and wood burner rule during UK ‘Black Sky Event’",
+    "score": 2
+  },
+  {
+    "original_title": "Prince William’s major issue for 2027 as future King dodges ‘chaos’",
+    "url": "https://www.express.co.uk/news/royal/2278478/prince-williams-major-issue-2027",
+    "domain": "express.co.uk",
+    "region": "GLOBAL",
+    "title": "Prince William’s major issue for 2027 as future King dodges ‘chaos’",
+    "score": 1
+  },
+  {
+    "original_title": "Tesco to introduce new £4.80 rule at all UK supermarkets in 2027",
+    "url": "https://www.express.co.uk/news/uk/2278474/tesco-introduce-new-480-rule",
+    "domain": "express.co.uk",
+    "region": "GLOBAL",
+    "title": "Tesco to introduce new £4.80 rule at all UK supermarkets in 2027",
+    "score": 7
+  },
+  {
+    "original_title": "Trapped under 15 feet of snow: How Gurez villagers' night of fear turned tragic",
+    "url": "https://timesofindia.indiatimes.com/city/srinagar/they-were-making-breakfast-after-a-night-without-sleep-when-tragedy-struck-the-harrowing-story-of-gurez-villagers-who-kept-their-shoes-and-socks-on-in-fear-before-a-massive-avalanche-claimed-31-lives/articleshow/137220666.cms",
     "domain": "timesofindia.com",
     "region": "GLOBAL",
-    "title": "'Telling it affects his life': Shami keeps Sooryavanshi's batting flaws secret",
+    "title": "Trapped under 15 feet of snow: How Gurez villagers' night of fear turned tragic",
     "score": 8
   },
   {
-    "original_title": "Microsoft CEO Satya Nadella reveals his cybersecurity priority for 2027",
-    "url": "https://timesofindia.indiatimes.com/technology/tech-news/microsoft-ceo-satya-nadella-reveals-his-cybersecurity-priority-for-2027-our-focus-is/articleshow/137222224.cms",
+    "original_title": "After Muizzu's attack, Delhi says Maldives remains an important ally",
+    "url": "https://timesofindia.indiatimes.com/india/after-muizzus-attack-delhi-says-maldives-remains-an-important-ally/articleshow/137233144.cms",
     "domain": "timesofindia.com",
     "region": "GLOBAL",
-    "title": "Microsoft CEO Satya Nadella reveals his cybersecurity priority for 2027",
+    "title": "After Muizzu's attack, Delhi says Maldives remains an important ally",
+    "score": 6
+  },
+  {
+    "original_title": "Sheikh Hasina blames Muhammad Yunus, Bangladesh PM Tarique Rahman for 'turmoil'",
+    "url": "https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-blames-muhammad-yunus-bangladesh-pm-tarique-rahman-for-turmoil/articleshow/137235501.cms",
+    "domain": "timesofindia.com",
+    "region": "GLOBAL",
+    "title": "Sheikh Hasina blames Muhammad Yunus, Bangladesh PM Tarique Rahman for 'turmoil'",
+    "score": 1
+  },
+  {
+    "original_title": "Hormuz crisis turns Indian ports into transshipment hubs",
+    "url": "https://timesofindia.indiatimes.com/india/hormuz-crisis-turns-indian-ports-into-transshipment-hubs/articleshow/137233605.cms",
+    "domain": "timesofindia.com",
+    "region": "GLOBAL",
+    "title": "Hormuz crisis turns Indian ports into transshipment hubs",
     "score": 5
   },
   {
-    "original_title": "New Year floods and landslides hit Indonesia",
-    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-    "domain": "aljazeera.com",
+    "original_title": "Judge blocks Mamdani plan to protect gig workers from deactivation",
+    "url": "https://timesofindia.indiatimes.com/technology/tech-news/a-federal-judge-has-blocked-new-york-mayor-zohran-mamdanis-plan-that-would-have-made-amazon-uber-and-instacart-to-prove-just-cause-before-removing-drivers-from-their-platform/articleshow/136994989.cms",
+    "domain": "timesofindia.com",
     "region": "GLOBAL",
-    "title": "New Year floods and landslides hit Indonesia",
-    "score": 7
+    "title": "Judge blocks Mamdani plan to protect gig workers from deactivation",
+    "score": 1
   },
   {
-    "original_title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-    "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
+    "original_title": "Amid Hasina row, PM Modi and Tarique Rahman hit reset",
+    "url": "https://timesofindia.indiatimes.com/india/amid-hasina-row-pm-modi-and-tarique-rahman-hit-reset/articleshow/137233750.cms",
+    "domain": "timesofindia.com",
+    "region": "GLOBAL",
+    "title": "Amid Hasina row, PM Modi and Tarique Rahman hit reset",
+    "score": 6
+  },
+  {
+    "original_title": "UK migrant crossings fall to lowest level in six years in 2026",
+    "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
     "domain": "aljazeera.com",
     "region": "GLOBAL",
-    "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+    "title": "UK migrant crossings fall to lowest level in six years in 2026",
+    "score": 1
+  },
+  {
+    "original_title": "Did Iran supply Cuba with drones? What we know about US claims",
+    "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "region": "GLOBAL",
+    "title": "Did Iran supply Cuba with drones? What we know about US claims",
     "score": 5
   },
   {
-    "original_title": "Israeli tanks advance in southern Syria on first day of 2027",
-    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss",
+    "original_title": "Several injured after truck explodes in New York",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
     "domain": "aljazeera.com",
     "region": "GLOBAL",
-    "title": "Israeli tanks advance in southern Syria on first day of 2027",
-    "score": 9
-  },
-  {
-    "original_title": "Chinese astronauts ring in 2027 from orbit",
-    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "region": "GLOBAL",
-    "title": "Chinese astronauts ring in 2027 from orbit",
-    "score": 9
-  },
-  {
-    "original_title": "Franklin expedition wreck dives paused: What it means for the mystery",
-    "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss",
-    "domain": "aljazeera.com",
-    "region": "GLOBAL",
-    "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+    "title": "Several injured after truck explodes in New York",
     "score": 2
   },
   {
-    "original_title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-    "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss",
+    "original_title": "New year storm hits California",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
     "domain": "aljazeera.com",
     "region": "GLOBAL",
-    "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-    "score": 8
+    "title": "New year storm hits California",
+    "score": 3
+  },
+  {
+    "original_title": "French police investigate new year explosion that injured dozens",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "region": "GLOBAL",
+    "title": "French police investigate new year explosion that injured dozens",
+    "score": 5
+  },
+  {
+    "original_title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+    "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+    "domain": "aljazeera.com",
+    "region": "GLOBAL",
+    "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+    "score": 4
+  },
+  {
+    "original_title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+    "url": "https://www.euronews.com/2027/01/01/israeli-strikes-across-gaza-kill-18-palestinians-including-child-as-attacks-continue-on-ne",
+    "domain": "euronews.com",
+    "region": "GLOBAL",
+    "title": "Israeli strikes across Gaza kill 18 Palestinians, including child, as attacks continue on New Year's Day",
+    "score": 1
   },
   {
     "original_title": "Latest news bulletin | January 1st, 2027 – Evening",
@@ -557,7 +565,7 @@
     "domain": "euronews.com",
     "region": "GLOBAL",
     "title": "Latest news bulletin | January 1st, 2027 – Evening",
-    "score": 6
+    "score": 7
   },
   {
     "original_title": "Thousands take icy New Year plunge at Scheveningen beach in the Netherlands",
@@ -565,7 +573,7 @@
     "domain": "euronews.com",
     "region": "GLOBAL",
     "title": "Thousands take icy New Year plunge at Scheveningen beach in the Netherlands",
-    "score": 8
+    "score": 4
   },
   {
     "original_title": "Winter storms flood Los Angeles and blanket Sierra Nevada in snow",
@@ -573,7 +581,7 @@
     "domain": "euronews.com",
     "region": "GLOBAL",
     "title": "Winter storms flood Los Angeles and blanket Sierra Nevada in snow",
-    "score": 2
+    "score": 8
   },
   {
     "original_title": "Switzerland remembers 41 victims of Crans-Montana bar fire",
@@ -581,7 +589,7 @@
     "domain": "euronews.com",
     "region": "GLOBAL",
     "title": "Switzerland remembers 41 victims of Crans-Montana bar fire",
-    "score": 3
+    "score": 2
   },
   {
     "original_title": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
@@ -589,14 +597,6 @@
     "domain": "euronews.com",
     "region": "GLOBAL",
     "title": "Mystery explosions rock Iran on New Year's night as Trump accuses Tehran of 'misbehaving'",
-    "score": 9
-  },
-  {
-    "original_title": "Latest news bulletin | January 1st, 2027 – Midday",
-    "url": "https://www.euronews.com/video/2027/01/01/latest-news-bulletin-january-1st-2027-midday",
-    "domain": "euronews.com",
-    "region": "GLOBAL",
-    "title": "Latest news bulletin | January 1st, 2027 – Midday",
     "score": 7
   },
   {
@@ -605,7 +605,7 @@
     "domain": "theonion.com",
     "region": "GLOBAL",
     "title": "Sweating, Crying Anderson Cooper Admits New Year’s Eve Ayahuasca Was Bad Idea",
-    "score": 5
+    "score": 6
   },
   {
     "original_title": "Americans Make New Year’s Resolutions",
@@ -613,7 +613,7 @@
     "domain": "theonion.com",
     "region": "GLOBAL",
     "title": "Americans Make New Year’s Resolutions",
-    "score": 5
+    "score": 3
   },
   {
     "original_title": "Benihana Launches Fast-Casual Spinoff Without Hibachi Show",
@@ -621,7 +621,7 @@
     "domain": "theonion.com",
     "region": "GLOBAL",
     "title": "Benihana Launches Fast-Casual Spinoff Without Hibachi Show",
-    "score": 3
+    "score": 6
   },
   {
     "original_title": "Hades Frown",
@@ -629,7 +629,7 @@
     "domain": "theonion.com",
     "region": "GLOBAL",
     "title": "Hades Frown",
-    "score": 8
+    "score": 9
   },
   {
     "original_title": "‘You Have Been Divinely Blessed’ Says Pope Covering For New Dog Peeing On Worshipper",
@@ -637,6 +637,6 @@
     "domain": "theonion.com",
     "region": "GLOBAL",
     "title": "‘You Have Been Divinely Blessed’ Says Pope Covering For New Dog Peeing On Worshipper",
-    "score": 4
+    "score": 9
   }
 ]
